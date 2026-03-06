@@ -1,0 +1,29 @@
+<doctype html>
+    <head>
+     <title>Botos con funcion</title>
+       <link rel="stylesheet" href="unidad1.css">
+    </head>
+    <body>
+      
+        <h1>Boton con una funcion</h1>
+        <br><br>
+        <div class="centrar">
+      <button  onclick="saludar()">Saludar</button>
+       </div>
+  <script>
+    function saludar(){
+     alert("Hola mundo")
+        }
+  </script>
+
+  <h2>Ingresa tu nombre</h2>
+  <br>
+  <input type="text" id="saludarusuario" value="este es un mensaje">
+  <button onclick="saludarusuario()">saludar</button>
+  <script>
+    function saludarusuario(){ 
+    alert("este es un mensaje "+document.getElementById("este es un mensaje").value)
+      }
+
+  </script>
+    </body>

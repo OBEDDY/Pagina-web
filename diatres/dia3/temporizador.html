@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<head>
+
+  <title>Reloj</title>
+</head>
+<body onload="comenzarreloj()">
+  <h1 id="textoalarma">00:00:00</h1>
+  <h2 id="textocalendario">00/00/00</h2>
+<button onclick="mostraralerta()">fecha</button>
+<script>
+  let elemtoTextoalarma = document.getElementById("textoalarma");
+  let elementotextofecha=document.getElementById("textocalendario");
+
+
+
+function comenzarreloj(){
+setInterval(tictac, 1000);
+
+  }
+
+  function tictac(){
+    let tiempoactual = new Date();
+    let hora = tiempoactual.getHours();
+    let minutos = tiempoactual.getMinutes();
+    let segundos = tiempoactual.getSeconds();
+   let dia = tiempoactual.getDate();
+   let mes=tiempoactual.getMonth();
+   let año=tiempoactual.getFullYear();
+    let textohora =  segundos;
+    elemtoTextoalarma.textContent=textohora;
+   
+    let textocalendario= dia + "/" + mes + "/" + año;   
+    
+    }
+
+    function mostraralerta(){
+      alert(textocalendario);
+      }
+</script> 
+</body>
